@@ -1,0 +1,51 @@
+ACME ANALYTICS - SOCIAL MEDIA & CONTENT MARKETING REPORT
+Marketing Department | Internal Use
+Reporting Period: Full Year 2024
+
+1. OVERVIEW
+This report summarizes Acme Analytics's content marketing and social media performance for 2024, covering the company blog, LinkedIn presence, and email newsletter.
+
+2. BLOG & SEO PERFORMANCE
+
+- Total blog posts published: 52 (avg. 1 per week)
+- Top-performing content themes: retail demand forecasting, inventory optimization, POS data integration guides
+- Organic blog traffic: 118,000 sessions for the year, up 33% from 2023
+- Top 3 performing articles:
+  1. "5 Signs Your Retail Business Needs Demand Forecasting" - 14,200 sessions
+  2. "How Karachi Fresh Mart Cut Stockouts by 40% with AcmeInsights" - 9,800 sessions
+  3. "Preparing Your Inventory for Eid Season: A Data-Driven Guide" - 8,600 sessions
+
+3. LINKEDIN PERFORMANCE (COMPANY PAGE)
+
+| Metric | 2023 | 2024 | YoY Change |
+|---|---|---|---|
+| Followers | 6,200 | 11,400 | +84% |
+| Avg. Engagement Rate | 2.1% | 3.4% | +62% |
+| Posts Published | 180 | 240 | +33% |
+| Leads Attributed | 640 | 1,180 | +84% |
+
+Top-performing content format: customer success story carousels, averaging 4.8% engagement rate versus a 3.4% page average.
+
+4. EMAIL NEWSLETTER
+
+- Subscriber base: 18,400 (up from 12,900 in 2023)
+- Average open rate: 26.8% (industry benchmark: 21%)
+- Average click-through rate: 4.2%
+- Highest-performing send: "Eid Season Forecasting Guide" (34.1% open rate)
+
+5. WEBINARS & VIRTUAL EVENTS
+
+| Webinar | Registrants | Attendance Rate |
+|---|---|---|
+| "Getting Started with AcmeInsights" (Q1) | 210 | 61% |
+| "Retail Trends in the UAE Market" (Q2) | 290 | 55% |
+| "Inventory Planning for Eid" (Q3) | 340 | 58% |
+| "2025 Retail Forecasting Outlook" (Q4) | 380 | 63% |
+
+6. RECOMMENDATIONS FOR 2025
+- Double down on customer success story content given consistently higher engagement across LinkedIn and blog channels.
+- Increase webinar cadence to quarterly-plus-one, given rising registrant numbers and steady attendance rates.
+- Localize a portion of content (Arabic-language blog posts and LinkedIn content) to support continued UAE growth.
+
+Prepared by: Marketing Content Team
+Distribution: Marketing, Executive Team

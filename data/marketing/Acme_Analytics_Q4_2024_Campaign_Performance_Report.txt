@@ -1,0 +1,47 @@
+ACME ANALYTICS - Q4 2024 MARKETING CAMPAIGN PERFORMANCE REPORT
+Marketing Department | Internal Use
+Reporting Period: October - December 2024
+
+1. OVERVIEW
+Q4 2024 was Acme Analytics's strongest quarter of the year for marketing-driven pipeline, coinciding with year-end retail promotions across Pakistan and the UAE. The "AcmeInsights for Retail Season" campaign was the primary driver, targeting retail businesses preparing for year-end sales spikes.
+
+2. CAMPAIGN SUMMARY
+
+Campaign: AcmeInsights for Retail Season
+- Channels: LinkedIn Ads, Google Search, Email Nurture, Regional Retail Trade Events
+- Budget: PKR 18.5 million
+- Duration: 6 weeks (Nov 1 - Dec 15, 2024)
+- Leads Generated: 1,240
+- Marketing Qualified Leads (MQLs): 410
+- Sales Qualified Leads (SQLs): 96
+- Closed-Won Deals: 22
+- Customer Acquisition Cost (CAC): PKR 84,000 per closed deal
+
+3. CHANNEL PERFORMANCE
+
+| Channel | Spend (PKR) | Leads | Cost per Lead | Conversion to SQL |
+|---|---|---|---|---|
+| LinkedIn Ads | 6.2M | 380 | 16,300 | 9.2% |
+| Google Search | 5.8M | 510 | 11,400 | 8.1% |
+| Email Nurture | 1.5M | 220 | 6,800 | 12.4% |
+| Trade Events (Karachi, Dubai) | 5.0M | 130 | 38,500 | 21.5% |
+
+Analysis: Trade events delivered the highest SQL conversion rate despite the highest cost per lead, reflecting the value of in-person relationship-building with retail decision-makers. LinkedIn Ads underperformed relative to Q3, likely due to increased competitive bidding during the holiday season.
+
+4. CONTENT & ENGAGEMENT
+- Published 14 blog posts and 3 customer case studies (Karachi Fresh Mart, Dubai Souq Retailers, Lahore FashionHub)
+- Webinar "Forecasting for the Eid Rush" attracted 340 registrants, 58% attendance rate
+- Email newsletter open rate: 28.4% (up from 24.1% in Q3)
+
+5. BRAND & WEBSITE METRICS
+- Website sessions: 62,000 (+19% QoQ)
+- Organic search traffic: +24% QoQ, driven by SEO investment in retail analytics keywords
+- Demo requests: 480 (+31% QoQ)
+
+6. KEY TAKEAWAYS & RECOMMENDATIONS
+- Increase trade event budget for Q1 2025 given strong SQL conversion.
+- Revisit LinkedIn Ads targeting and creative to reduce cost per lead.
+- Expand customer case study library, particularly for UAE-based retailers, to support regional expansion messaging.
+
+Prepared by: Marketing Analytics Team
+Distribution: Marketing, Sales Leadership, Executive Team

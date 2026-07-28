@@ -1,0 +1,46 @@
+ACME ANALYTICS - CUSTOMER ACQUISITION & CHANNEL REPORT
+Marketing Department | Internal Use
+Reporting Period: Full Year 2024
+
+1. PURPOSE
+This report analyzes how new AcmeInsights customers were acquired in 2024, breaking down performance by acquisition channel, customer segment, and region to guide 2025 budget allocation.
+
+2. NEW CUSTOMER ACQUISITION BY CHANNEL
+
+| Channel | New Customers | % of Total | Avg. Deal Size (PKR/yr) |
+|---|---|---|---|
+| Inbound (Organic + Content) | 38 | 32% | 210,000 |
+| Paid Digital Advertising | 29 | 24% | 195,000 |
+| Trade Events & Field Sales | 22 | 18% | 285,000 |
+| Referrals & Partnerships | 18 | 15% | 240,000 |
+| Outbound Sales Prospecting | 13 | 11% | 175,000 |
+| Total | 120 | 100% | 218,000 (avg) |
+
+3. ACQUISITION BY CUSTOMER SEGMENT
+
+| Segment | New Customers | Notes |
+|---|---|---|
+| Small Independent Retailers (1-3 stores) | 54 | Primarily acquired via paid digital and inbound |
+| Mid-Market Retail Chains (4-15 stores) | 46 | Mixed channel; trade events increasingly important |
+| Enterprise Retail Groups (15+ stores) | 20 | Almost entirely acquired via trade events and referrals |
+
+4. ACQUISITION BY REGION
+
+| Region | New Customers | % of Total |
+|---|---|---|
+| Pakistan (Karachi, Lahore, Islamabad, other) | 79 | 66% |
+| UAE (Dubai, Abu Dhabi) | 35 | 29% |
+| Other (remote/distributed customers) | 6 | 5% |
+
+5. KEY OBSERVATIONS
+- Trade events and referrals produce the highest average deal size, consistent with their effectiveness in reaching enterprise retail groups.
+- Paid digital advertising remains the most cost-efficient channel for acquiring small independent retailers but yields smaller average deal sizes.
+- UAE acquisition grew from 14% of new customers in 2023 to 29% in 2024, reflecting the success of the Dubai market entry campaign launched in Q2.
+
+6. RECOMMENDATIONS FOR 2025
+- Increase enterprise-focused trade event investment given higher deal sizes and strong SQL conversion.
+- Build a dedicated onboarding and content track for small independent retailers to improve retention post-acquisition, given their higher acquisition volume but lower deal size.
+- Continue UAE expansion investment, with consideration for a similar campaign structure in Saudi Arabia in 2026.
+
+Prepared by: Marketing Analytics Team, in coordination with Sales Operations
+Distribution: Marketing, Sales Leadership, Executive Team

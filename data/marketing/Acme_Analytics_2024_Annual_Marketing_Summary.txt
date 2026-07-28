@@ -1,0 +1,46 @@
+ACME ANALYTICS - 2024 ANNUAL MARKETING SUMMARY
+Marketing Department | Internal Use
+
+1. YEAR IN REVIEW
+2024 was a growth year for Acme Analytics's marketing function, supporting the company's expansion from Pakistan into the UAE market. Total marketing spend for the year was PKR 62 million, up 28% from 2023, driven primarily by increased digital advertising and the launch of a regional trade event presence.
+
+2. FULL-YEAR PERFORMANCE SUMMARY
+
+| Metric | 2023 | 2024 | YoY Change |
+|---|---|---|---|
+| Total Marketing Spend | PKR 48.4M | PKR 62.0M | +28% |
+| Total Leads Generated | 3,180 | 4,650 | +46% |
+| Marketing Qualified Leads (MQLs) | 980 | 1,520 | +55% |
+| Sales Qualified Leads (SQLs) | 260 | 380 | +46% |
+| Closed-Won Deals (Marketing-Sourced) | 58 | 84 | +45% |
+| Website Sessions (Annual) | 165,000 | 208,000 | +26% |
+| Average Customer Acquisition Cost (CAC) | PKR 95,000 | PKR 82,500 | -13% |
+
+3. QUARTERLY BREAKDOWN
+
+Q1: Focus on brand refresh and content foundation; 780 leads generated.
+Q2: Launch of Dubai market entry campaign; 1,050 leads generated.
+Q3: Pre-Eid retail season campaign; 1,180 leads generated.
+Q4: Year-end retail push and trade events; 1,240 leads generated (see Q4 Campaign Performance Report for detail).
+
+4. CHANNEL MIX (FULL YEAR)
+- Digital Advertising (LinkedIn, Google): 48% of spend, 52% of leads
+- Content & SEO: 14% of spend, 21% of leads
+- Trade Events & Field Marketing: 22% of spend, 12% of leads (highest SQL conversion rate at 19.8%)
+- Email & Lifecycle Marketing: 8% of spend, 11% of leads
+- Partnerships & Referrals: 8% of spend, 4% of leads
+
+5. NOTABLE INITIATIVES
+- Launched Acme Analytics's first regional trade event presence at the Gulf Retail Tech Summit (Dubai, May 2024).
+- Published 6 customer case studies across Pakistan and UAE retail segments.
+- Rebuilt marketing website on a new CMS, improving page load times by 40% and organic search visibility.
+- Piloted a customer referral program, contributing 34 new leads in H2 2024.
+
+6. 2025 PRIORITIES
+- Expand trade event presence given strong ROI on SQL conversion.
+- Increase investment in customer case studies and testimonials, particularly from UAE accounts, to support regional credibility.
+- Formalize the customer referral program with structured incentives.
+- Improve marketing-to-sales handoff process to reduce MQL-to-SQL drop-off (currently 25%).
+
+Prepared by: Marketing Analytics Team
+Distribution: Marketing, Sales Leadership, Executive Team

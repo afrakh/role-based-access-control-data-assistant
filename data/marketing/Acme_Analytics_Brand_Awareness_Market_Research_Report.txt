@@ -1,0 +1,53 @@
+ACME ANALYTICS - BRAND AWARENESS & MARKET RESEARCH REPORT
+Marketing Department | Internal Use
+Reporting Period: 2024 (Survey conducted November 2024)
+
+1. PURPOSE
+This report summarizes findings from Acme Analytics's annual brand awareness survey and competitive market research, conducted to inform 2025 positioning and messaging strategy.
+
+2. METHODOLOGY
+- Survey distributed to 450 retail business decision-makers across Pakistan and the UAE (existing customers excluded)
+- Response rate: 22% (99 completed responses)
+- Supplemented with desk research on 4 competing retail analytics providers active in the region
+
+3. BRAND AWARENESS FINDINGS
+
+| Metric | 2023 | 2024 |
+|---|---|---|
+| Unaided brand awareness (Pakistan) | 9% | 17% |
+| Unaided brand awareness (UAE) | 2% | 8% |
+| Aided brand awareness (Pakistan) | 24% | 38% |
+| Aided brand awareness (UAE) | 11% | 21% |
+
+Unaided awareness in Pakistan nearly doubled year-over-year, reflecting increased content marketing and trade event visibility. UAE awareness remains comparatively low, consistent with the market being newer for Acme Analytics.
+
+4. PERCEIVED BRAND ATTRIBUTES
+Survey respondents who recognized the AcmeInsights brand associated it most strongly with:
+1. "Easy to use" (61% of aware respondents)
+2. "Good for small and mid-sized retailers" (54%)
+3. "Reliable customer support" (47%)
+4. "Advanced forecasting features" (33%)
+
+Notably, "advanced forecasting features" ranked lower than expected given this is a key product differentiator, suggesting an opportunity to strengthen messaging around forecasting capabilities in 2025.
+
+5. COMPETITIVE LANDSCAPE SUMMARY
+
+| Competitor | Region Focus | Perceived Strength | Perceived Weakness |
+|---|---|---|---|
+| RetailIQ (regional competitor) | Pakistan, India | Strong enterprise features | Higher price point, complex onboarding |
+| DataShelf (regional competitor) | UAE, GCC | Strong UAE brand presence | Limited forecasting capability |
+| Generic BI tools (Power BI, Tableau) | Global | Familiarity, flexibility | Not retail-specific, requires technical setup |
+| In-house/spreadsheet solutions | All regions | Free, familiar | Not scalable, error-prone |
+
+6. KEY TAKEAWAYS
+- Acme Analytics's strongest perceived differentiator among aware customers is ease of use, not its forecasting capability, despite forecasting being a core product investment area.
+- In-house/spreadsheet solutions remain the largest source of "competition" by inertia, particularly among small independent retailers.
+- UAE brand awareness lags Pakistan significantly, reinforcing the need for continued regional investment.
+
+7. RECOMMENDATIONS FOR 2025
+- Rebalance messaging to more prominently feature forecasting and inventory optimization capabilities, not just ease of use.
+- Develop a specific "switch from spreadsheets" campaign targeting small independent retailers still using manual processes.
+- Increase UAE-specific brand-building activity (local case studies, Arabic-language content, regional press coverage) to close the awareness gap with DataShelf.
+
+Prepared by: Marketing Analytics Team
+Distribution: Marketing, Product, Executive Team

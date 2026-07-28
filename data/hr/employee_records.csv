@@ -1,0 +1,101 @@
+employee_id,full_name,role,department,email,location,date_of_birth,date_of_joining,manager_id,salary,leave_balance,leaves_taken,attendance_pct,performance_rating,last_review_date
+ACMEEMP1000,Ayesha Baig,QA Engineer,Quality Assurance,ayesha.baig@acme-analytics.example,Rawalpindi,1981-04-05,2019-02-24,ACMEEMP1086,428113.84,17,0,91.8,1,2024-01-31
+ACMEEMP1001,Kamran Soomro,UX Designer,Design,kamran.soomro@acme-analytics.example,Karachi,1983-12-02,2025-04-15,ACMEEMP1089,336122.5,7,14,91.78,1,2024-06-12
+ACMEEMP1002,Sana Baig,Business Analyst,Business,sana.baig@acme-analytics.example,Rawalpindi,1990-02-05,2019-02-23,ACMEEMP1011,258565.83,11,5,92.07,1,2025-04-15
+ACMEEMP1003,Uzma Siddiqui,Compliance Officer,Compliance,uzma.siddiqui@acme-analytics.example,Faisalabad,1991-03-23,2024-06-22,ACMEEMP1024,411148.76,1,21,84.56,3,2024-03-22
+ACMEEMP1004,Hira Javed,Customer Support,Operations,hira.javed@acme-analytics.example,Dubai,1991-05-14,2019-10-29,ACMEEMP1047,246977.23,21,1,94.03,1,2025-09-15
+ACMEEMP1005,Sadia Qureshi,Marketing Manager,Marketing,sadia.qureshi@acme-analytics.example,Dubai,1992-01-08,2021-01-10,ACMEEMP1081,403436.12,7,10,96.85,1,2024-08-22
+ACMEEMP1006,Sana Javed,Customer Support,Operations,sana.javed@acme-analytics.example,Lahore,1984-06-18,2024-05-12,ACMEEMP1091,227898.6,20,1,87.91,4,2024-05-26
+ACMEEMP1007,Kamran Tariq,Compliance Officer,Compliance,kamran.tariq@acme-analytics.example,Faisalabad,1994-03-21,2024-07-18,ACMEEMP1051,250138.33,4,16,89.87,1,2024-04-22
+ACMEEMP1008,Imran Mirza,UX Designer,Design,imran.mirza@acme-analytics.example,Lahore,1992-04-05,2022-04-13,ACMEEMP1076,548177.05,16,2,99.41,1,2025-11-27
+ACMEEMP1009,Sadia Baig,Product Manager,Product,sadia.baig@acme-analytics.example,Multan,1980-01-02,2021-04-17,ACMEEMP1055,154334.14,0,8,99.43,2,2025-06-03
+ACMEEMP1010,Nadia Soomro,UX Designer,Design,nadia.soomro@acme-analytics.example,Rawalpindi,1981-11-09,2022-03-12,ACMEEMP1097,155928.05,16,0,91.97,4,2024-01-20
+ACMEEMP1011,Rayyan Chaudhry,QA Engineer,Quality Assurance,rayyan.chaudhry@acme-analytics.example,Karachi,1985-10-21,2024-05-12,ACMEEMP1010,120257.12,15,1,99.55,5,2024-05-08
+ACMEEMP1012,Waqas Tariq,Marketing Manager,Marketing,waqas.tariq@acme-analytics.example,Faisalabad,1998-09-02,2024-10-20,ACMEEMP1054,533250.57,17,5,93.79,3,2025-02-12
+ACMEEMP1013,Tehmina Rashid,Data Scientist,Data,tehmina.rashid@acme-analytics.example,Dubai,1980-06-05,2020-10-12,ACMEEMP1028,110092.17,0,18,91.07,5,2024-08-13
+ACMEEMP1014,Bilal Qureshi,Financial Analyst,Finance,bilal.qureshi@acme-analytics.example,Karachi,1989-10-27,2018-10-18,ACMEEMP1065,191862.18,21,1,84.28,2,2025-08-07
+ACMEEMP1015,Laiba Sheikh,Software Engineer,Technology,laiba.sheikh@acme-analytics.example,Rawalpindi,1979-03-26,2019-02-02,ACMEEMP1084,282594.06,13,6,89.34,1,2025-11-20
+ACMEEMP1016,Hira Ahmed,Security Engineer,Technology,hira.ahmed@acme-analytics.example,Multan,1979-11-26,2020-10-15,ACMEEMP1024,169398.19,14,2,88.43,3,2025-04-18
+ACMEEMP1017,Danish Rashid,Compliance Officer,Compliance,danish.rashid@acme-analytics.example,Lahore,1977-04-08,2025-04-25,ACMEEMP1069,472932.96,2,7,83.32,4,2025-05-07
+ACMEEMP1018,Saad Ahmed,Marketing Manager,Marketing,saad.ahmed@acme-analytics.example,Peshawar,1975-02-05,2022-05-19,ACMEEMP1033,515463.49,14,4,88.46,5,2025-11-08
+ACMEEMP1019,Iqra Shaikh,Operations Executive,Operations,iqra.shaikh@acme-analytics.example,Rawalpindi,1977-08-16,2024-06-30,ACMEEMP1094,334831.74,10,0,81.0,4,2025-05-29
+ACMEEMP1020,Rabia Raza,Account Executive,Sales,rabia.raza@acme-analytics.example,Lahore,1983-05-03,2018-10-08,ACMEEMP1076,111941.61,7,12,82.4,5,2024-09-09
+ACMEEMP1021,Bushra Abbasi,Financial Analyst,Finance,bushra.abbasi@acme-analytics.example,Peshawar,1998-06-14,2021-07-19,ACMEEMP1033,176001.82,22,0,84.77,4,2024-05-14
+ACMEEMP1022,Nadia Rashid,HR Manager,HR,nadia.rashid@acme-analytics.example,Lahore,1975-06-02,2023-02-21,ACMEEMP1079,549273.59,3,2,90.75,5,2024-09-28
+ACMEEMP1023,Rayyan Siddiqui,QA Engineer,Quality Assurance,rayyan.siddiqui@acme-analytics.example,Multan,1987-10-14,2019-10-09,ACMEEMP1056,471860.13,22,0,92.23,5,2024-01-09
+ACMEEMP1024,Sadia Chaudhry,Accounts Payable Specialist,Finance,sadia.chaudhry@acme-analytics.example,Islamabad,1986-11-12,2019-04-18,ACMEEMP1013,428935.84,4,8,85.63,2,2024-12-17
+ACMEEMP1025,Moiz Soomro,Data Analyst,Data,moiz.soomro@acme-analytics.example,Faisalabad,1977-04-12,2019-01-14,ACMEEMP1081,279080.61,8,0,80.07,2,2025-10-14
+ACMEEMP1026,Javeria Rashid,Compliance Officer,Compliance,javeria.rashid@acme-analytics.example,Peshawar,1975-06-08,2019-04-04,ACMEEMP1009,524173.94,22,0,90.91,3,2025-08-19
+ACMEEMP1027,Warda Farooq,Account Executive,Sales,warda.farooq@acme-analytics.example,Faisalabad,1991-05-11,2018-06-13,ACMEEMP1045,178735.97,7,3,87.07,5,2025-02-20
+ACMEEMP1028,Iqra Qureshi,Marketing Manager,Marketing,iqra.qureshi@acme-analytics.example,Islamabad,1993-06-30,2018-04-12,ACMEEMP1022,426185.3,10,12,98.61,2,2024-09-30
+ACMEEMP1029,Faisal Javed,Account Executive,Sales,faisal.javed@acme-analytics.example,Dubai,1984-12-23,2020-03-28,ACMEEMP1058,244339.46,7,7,80.47,2,2025-02-12
+ACMEEMP1030,Danish Baig,HR Generalist,HR,danish.baig@acme-analytics.example,Peshawar,1999-01-20,2021-09-18,ACMEEMP1003,134210.62,8,2,91.61,3,2024-02-09
+ACMEEMP1031,Talha Iqbal,HR Manager,HR,talha.iqbal@acme-analytics.example,Peshawar,1997-12-10,2019-04-19,ACMEEMP1049,502767.22,6,8,80.89,4,2024-01-02
+ACMEEMP1032,Sadia Shaikh,HR Generalist,HR,sadia.shaikh@acme-analytics.example,Peshawar,1978-02-20,2025-06-13,ACMEEMP1042,372883.04,21,0,94.39,3,2025-06-03
+ACMEEMP1033,Talha Hashmi,Security Engineer,Technology,talha.hashmi@acme-analytics.example,Faisalabad,1999-11-14,2019-06-06,ACMEEMP1024,277609.78,12,10,94.96,2,2025-09-22
+ACMEEMP1034,Uzma Tariq,Sales Manager,Sales,uzma.tariq@acme-analytics.example,Faisalabad,1987-11-14,2020-05-10,ACMEEMP1055,449306.65,19,2,89.3,4,2025-11-22
+ACMEEMP1035,Waqas Raza,Financial Analyst,Finance,waqas.raza@acme-analytics.example,Faisalabad,1998-02-14,2025-06-12,ACMEEMP1081,371052.58,2,7,93.45,2,2024-07-22
+ACMEEMP1036,Bilal Qureshi,Data Analyst,Data,bilal.qureshi@acme-analytics.example,Lahore,1995-06-06,2022-08-25,ACMEEMP1080,350565.32,22,0,89.88,2,2024-05-31
+ACMEEMP1037,Ayesha Malik,Software Engineer,Technology,ayesha.malik@acme-analytics.example,Rawalpindi,1982-11-21,2025-10-21,ACMEEMP1066,298338.45,17,1,98.34,1,2025-04-12
+ACMEEMP1038,Usman Soomro,Compliance Officer,Compliance,usman.soomro@acme-analytics.example,Multan,1994-11-08,2024-11-14,ACMEEMP1092,499249.54,13,8,88.91,2,2025-05-01
+ACMEEMP1039,Kamran Baig,Data Scientist,Data,kamran.baig@acme-analytics.example,Dubai,1985-09-24,2021-01-29,ACMEEMP1056,116417.18,9,3,85.43,3,2025-07-07
+ACMEEMP1040,Hamza Qureshi,Security Engineer,Technology,hamza.qureshi@acme-analytics.example,Islamabad,1984-08-06,2018-09-21,ACMEEMP1053,271571.7,17,3,88.31,2,2025-03-06
+ACMEEMP1041,Asad Khan,Risk Analyst,Risk,asad.khan@acme-analytics.example,Peshawar,1996-05-24,2018-01-25,ACMEEMP1045,220347.95,12,6,90.76,5,2025-09-09
+ACMEEMP1042,Amna Qureshi,Customer Support,Operations,amna.qureshi@acme-analytics.example,Peshawar,1996-10-13,2018-04-29,ACMEEMP1049,237980.89,21,1,94.48,4,2024-05-10
+ACMEEMP1043,Sadia Khan,Security Engineer,Technology,sadia.khan@acme-analytics.example,Karachi,1978-10-07,2025-03-17,ACMEEMP1054,143778.76,14,2,81.01,4,2024-12-01
+ACMEEMP1044,Omar Hashmi,Security Engineer,Technology,omar.hashmi@acme-analytics.example,Faisalabad,1993-11-28,2020-10-30,ACMEEMP1010,301044.21,17,0,99.99,3,2024-08-17
+ACMEEMP1045,Bushra Khan,QA Engineer,Quality Assurance,bushra.khan@acme-analytics.example,Rawalpindi,1975-11-30,2024-12-19,ACMEEMP1019,192116.12,15,1,91.27,2,2025-04-21
+ACMEEMP1046,Tehmina Raza,UX Designer,Design,tehmina.raza@acme-analytics.example,Lahore,1982-05-07,2021-06-28,ACMEEMP1013,351981.82,9,9,93.54,4,2025-02-10
+ACMEEMP1047,Kiran Siddiqui,Risk Analyst,Risk,kiran.siddiqui@acme-analytics.example,Rawalpindi,1979-07-28,2025-10-26,ACMEEMP1098,221743.86,21,0,95.92,5,2024-02-12
+ACMEEMP1048,Talha Iqbal,Financial Analyst,Finance,talha.iqbal@acme-analytics.example,Multan,1975-07-27,2022-09-17,ACMEEMP1062,129603.27,11,10,97.82,4,2025-12-25
+ACMEEMP1049,Imran Soomro,Product Manager,Product,imran.soomro@acme-analytics.example,Faisalabad,1999-02-21,2023-06-04,ACMEEMP1059,284720.01,18,2,86.44,2,2024-03-29
+ACMEEMP1050,Usman Qureshi,DevOps Engineer,Technology,usman.qureshi@acme-analytics.example,Peshawar,1990-02-02,2018-04-28,ACMEEMP1063,479947.83,5,15,84.24,3,2024-12-14
+ACMEEMP1051,Fahad Baig,Compliance Officer,Compliance,fahad.baig@acme-analytics.example,Karachi,1998-03-05,2020-02-22,ACMEEMP1010,193437.34,13,7,91.1,2,2025-12-08
+ACMEEMP1052,Waqas Rashid,Sales Manager,Sales,waqas.rashid@acme-analytics.example,Lahore,1988-03-13,2020-06-26,ACMEEMP1051,405139.96,9,10,91.63,4,2025-07-20
+ACMEEMP1053,Warda Tariq,HR Manager,HR,warda.tariq@acme-analytics.example,Multan,1995-05-10,2021-01-14,ACMEEMP1039,198159.73,3,6,86.31,5,2025-12-07
+ACMEEMP1054,Junaid Sheikh,Customer Support,Operations,junaid.sheikh@acme-analytics.example,Faisalabad,1979-07-06,2020-03-06,ACMEEMP1037,186917.09,5,9,80.28,5,2024-05-09
+ACMEEMP1055,Bilal Tariq,Operations Executive,Operations,bilal.tariq@acme-analytics.example,Islamabad,1997-01-07,2019-02-25,ACMEEMP1001,349810.18,15,7,88.8,2,2024-02-22
+ACMEEMP1056,Waqas Malik,Financial Analyst,Finance,waqas.malik@acme-analytics.example,Peshawar,1997-01-21,2018-10-31,ACMEEMP1073,375839.48,1,4,82.98,5,2024-11-07
+ACMEEMP1057,Kamran Malik,Compliance Officer,Compliance,kamran.malik@acme-analytics.example,Peshawar,1985-02-14,2023-11-11,ACMEEMP1048,291741.8,14,4,97.19,4,2024-11-08
+ACMEEMP1058,Bushra Abbasi,Accounts Payable Specialist,Finance,bushra.abbasi@acme-analytics.example,Rawalpindi,1984-06-19,2020-12-19,ACMEEMP1084,118158.11,7,5,91.03,2,2024-01-03
+ACMEEMP1059,Fahad Sheikh,Operations Executive,Operations,fahad.sheikh@acme-analytics.example,Karachi,1985-05-20,2021-03-26,ACMEEMP1090,212877.64,14,1,93.74,3,2025-10-02
+ACMEEMP1060,Kiran Mirza,Accounts Payable Specialist,Finance,kiran.mirza@acme-analytics.example,Rawalpindi,1981-09-07,2020-12-24,ACMEEMP1018,113562.62,5,9,91.89,5,2024-10-22
+ACMEEMP1061,Usman Chaudhry,Security Engineer,Technology,usman.chaudhry@acme-analytics.example,Faisalabad,1997-06-13,2024-01-21,ACMEEMP1063,285746.67,19,0,97.78,3,2025-09-10
+ACMEEMP1062,Danish Qureshi,Risk Analyst,Risk,danish.qureshi@acme-analytics.example,Karachi,1987-02-02,2024-06-18,ACMEEMP1005,438661.23,5,15,90.37,4,2024-10-11
+ACMEEMP1063,Asad Mirza,Product Manager,Product,asad.mirza@acme-analytics.example,Dubai,1979-02-03,2023-04-10,ACMEEMP1044,271923.6,10,10,82.09,2,2024-12-03
+ACMEEMP1064,Waqas Chaudhry,Security Engineer,Technology,waqas.chaudhry@acme-analytics.example,Karachi,1995-05-27,2018-12-27,ACMEEMP1040,198627.46,3,12,97.29,1,2025-11-04
+ACMEEMP1065,Zara Mirza,Account Executive,Sales,zara.mirza@acme-analytics.example,Rawalpindi,1998-04-04,2022-01-21,ACMEEMP1079,435528.28,20,1,95.19,2,2024-09-30
+ACMEEMP1066,Nadia Rashid,Data Analyst,Data,nadia.rashid@acme-analytics.example,Lahore,1976-04-17,2025-01-24,ACMEEMP1077,455677.45,22,0,86.21,1,2025-07-19
+ACMEEMP1067,Kamran Malik,DevOps Engineer,Technology,kamran.malik@acme-analytics.example,Lahore,1981-11-27,2023-08-04,ACMEEMP1091,217174.93,22,0,88.31,4,2025-04-28
+ACMEEMP1068,Zain Farooq,Security Engineer,Technology,zain.farooq@acme-analytics.example,Rawalpindi,1997-10-19,2019-07-14,ACMEEMP1008,209836.28,13,5,98.68,5,2024-09-30
+ACMEEMP1069,Nadia Chaudhry,Risk Analyst,Risk,nadia.chaudhry@acme-analytics.example,Dubai,1981-08-31,2023-01-04,ACMEEMP1068,307640.45,10,8,95.25,4,2025-04-11
+ACMEEMP1070,Kiran Qureshi,Risk Analyst,Risk,kiran.qureshi@acme-analytics.example,Peshawar,1985-06-23,2022-08-10,ACMEEMP1005,229542.87,15,6,87.72,2,2025-05-22
+ACMEEMP1071,Iqra Soomro,Risk Analyst,Risk,iqra.soomro@acme-analytics.example,Multan,1979-07-03,2022-12-09,ACMEEMP1012,327197.01,14,0,94.44,4,2025-11-01
+ACMEEMP1072,Fatima Sheikh,Customer Support,Operations,fatima.sheikh@acme-analytics.example,Multan,1992-10-30,2025-04-15,ACMEEMP1010,480329.69,21,1,99.07,4,2025-07-08
+ACMEEMP1073,Danish Qureshi,Product Manager,Product,danish.qureshi@acme-analytics.example,Faisalabad,1985-03-16,2019-01-06,ACMEEMP1055,539818.73,20,2,97.44,4,2024-06-19
+ACMEEMP1074,Ayesha Ahmed,HR Manager,HR,ayesha.ahmed@acme-analytics.example,Karachi,1988-02-28,2022-01-08,ACMEEMP1047,282422.79,7,13,91.31,2,2024-06-23
+ACMEEMP1075,Fahad Javed,UX Designer,Design,fahad.javed@acme-analytics.example,Rawalpindi,1997-04-28,2024-07-16,ACMEEMP1018,189128.57,20,1,89.19,1,2025-04-21
+ACMEEMP1076,Sadia Raza,Financial Analyst,Finance,sadia.raza@acme-analytics.example,Dubai,1990-07-02,2024-08-03,ACMEEMP1038,380301.19,13,4,89.13,3,2024-07-22
+ACMEEMP1077,Amna Malik,QA Engineer,Quality Assurance,amna.malik@acme-analytics.example,Peshawar,1991-02-07,2024-06-12,ACMEEMP1037,546565.26,9,0,99.55,4,2024-10-08
+ACMEEMP1078,Bilal Abbasi,Data Analyst,Data,bilal.abbasi@acme-analytics.example,Faisalabad,1985-04-28,2024-10-22,ACMEEMP1045,182932.13,6,8,93.55,2,2025-10-05
+ACMEEMP1079,Bilal Chaudhry,DevOps Engineer,Technology,bilal.chaudhry@acme-analytics.example,Karachi,1991-05-14,2019-06-23,ACMEEMP1011,507525.07,10,11,88.31,2,2024-05-15
+ACMEEMP1080,Tehmina Soomro,Data Scientist,Data,tehmina.soomro@acme-analytics.example,Faisalabad,1982-05-19,2020-11-18,ACMEEMP1061,534670.52,9,11,97.4,1,2025-04-24
+ACMEEMP1081,Iqra Qureshi,Security Engineer,Technology,iqra.qureshi@acme-analytics.example,Multan,1979-01-19,2022-06-05,ACMEEMP1001,204295.53,3,14,87.37,3,2025-08-21
+ACMEEMP1082,Rayyan Malik,QA Engineer,Quality Assurance,rayyan.malik@acme-analytics.example,Dubai,1976-02-15,2024-12-12,ACMEEMP1071,234162.95,19,1,92.95,4,2025-12-18
+ACMEEMP1083,Talha Malik,Business Analyst,Business,talha.malik@acme-analytics.example,Karachi,1976-09-01,2021-05-31,ACMEEMP1063,134576.63,7,4,87.77,3,2025-11-17
+ACMEEMP1084,Sadia Mirza,Risk Analyst,Risk,sadia.mirza@acme-analytics.example,Islamabad,1993-08-11,2025-05-06,ACMEEMP1012,471835.75,19,3,98.77,3,2024-02-03
+ACMEEMP1085,Kiran Rashid,DevOps Engineer,Technology,kiran.rashid@acme-analytics.example,Rawalpindi,1991-04-09,2019-02-11,ACMEEMP1087,252647.43,20,1,81.21,3,2024-07-13
+ACMEEMP1086,Zara Siddiqui,Content Strategist,Marketing,zara.siddiqui@acme-analytics.example,Karachi,1977-04-08,2021-09-28,ACMEEMP1031,544745.82,18,1,81.37,5,2024-07-31
+ACMEEMP1087,Laiba Hashmi,Business Analyst,Business,laiba.hashmi@acme-analytics.example,Karachi,1987-06-09,2019-08-16,ACMEEMP1016,333901.26,5,3,93.21,1,2024-05-14
+ACMEEMP1088,Kamran Zaidi,HR Manager,HR,kamran.zaidi@acme-analytics.example,Karachi,1982-10-25,2020-12-22,ACMEEMP1006,139576.52,13,8,82.27,1,2025-05-02
+ACMEEMP1089,Rayyan Soomro,Risk Analyst,Risk,rayyan.soomro@acme-analytics.example,Lahore,1995-04-11,2023-08-26,ACMEEMP1028,524345.35,1,21,90.42,4,2025-10-20
+ACMEEMP1090,Bushra Sheikh,Security Engineer,Technology,bushra.sheikh@acme-analytics.example,Peshawar,1979-11-04,2023-07-02,ACMEEMP1091,507559.39,2,2,86.44,2,2024-03-08
+ACMEEMP1091,Fahad Zaidi,Compliance Officer,Compliance,fahad.zaidi@acme-analytics.example,Multan,1992-02-01,2024-09-12,ACMEEMP1067,218601.94,16,4,88.6,1,2025-11-01
+ACMEEMP1092,Sadia Shaikh,Software Engineer,Technology,sadia.shaikh@acme-analytics.example,Dubai,1985-04-01,2022-08-22,ACMEEMP1043,468887.04,12,6,94.58,3,2025-03-13
+ACMEEMP1093,Moiz Iqbal,Business Analyst,Business,moiz.iqbal@acme-analytics.example,Dubai,1978-01-04,2019-01-09,ACMEEMP1010,123818.15,3,11,96.23,5,2024-03-02
+ACMEEMP1094,Sadia Tariq,HR Manager,HR,sadia.tariq@acme-analytics.example,Lahore,1993-06-05,2021-12-19,ACMEEMP1085,522331.04,13,0,99.36,5,2024-11-15
+ACMEEMP1095,Asad Soomro,Content Strategist,Marketing,asad.soomro@acme-analytics.example,Islamabad,1996-08-18,2020-07-07,ACMEEMP1013,244553.58,17,2,82.3,3,2025-08-10
+ACMEEMP1096,Talha Tariq,UX Designer,Design,talha.tariq@acme-analytics.example,Karachi,1986-12-30,2018-04-29,ACMEEMP1023,208437.08,9,5,87.02,2,2024-05-26
+ACMEEMP1097,Uzma Siddiqui,Business Analyst,Business,uzma.siddiqui@acme-analytics.example,Karachi,1979-02-12,2023-12-13,ACMEEMP1027,256811.37,14,5,83.15,3,2024-11-28
+ACMEEMP1098,Mehak Abbasi,Financial Analyst,Finance,mehak.abbasi@acme-analytics.example,Karachi,1981-12-24,2019-10-07,ACMEEMP1096,370383.95,21,0,85.44,4,2025-05-12
+ACMEEMP1099,Warda Baig,Content Strategist,Marketing,warda.baig@acme-analytics.example,Lahore,1990-06-26,2022-10-27,ACMEEMP1014,213125.84,21,1,90.53,3,2024-02-16
