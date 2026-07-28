@@ -2,8 +2,6 @@
 
 An internal AI assistant that answers employee questions using company documents — with strict role-based access control, prompt injection defense, and automated groundedness verification to prevent hallucination.
 
----
-
 ## Overview
 
 This project combines Retrieval-Augmented Generation (RAG) with grade security:
@@ -144,16 +142,17 @@ npm run dev
 
 ---
 
-## 🔐 Security Notes
+## Security Notes
 
 - All document retrieval is filtered at the vector-database level based on the authenticated user's role.
 - Passwords in `users.py` are stored in plain text for demo purposes only — this should be replaced with hashed passwords (e.g. bcrypt) before any real deployment.
 
 
----
-
-## 📌 Future Improvements
+## Future Improvements
 
 - Document upload feature for dynamically adding new department-tagged content
 - Fine-grained, attribute-based access control beyond department-level RBAC
+
+## Tutorial
+[▶️ Watch Demo Video]([https://drive.google.com/file/d/YOUR_FILE_ID/view](https://drive.google.com/file/d/1uY0fDrlixw3F_94kf5zcLD50wYfY1bSF/view?usp=sharing))
 
