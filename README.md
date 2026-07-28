@@ -1,10 +1,10 @@
 # RBAC-RAG — AI Assistant with Role-Based Access Control
 
-An internal AI assistant that answers employee questions using company documents — with strict role-based access control, prompt injection defense, and automated groundedness verification to prevent hallucination.
+An internal AI assistant that answers employee questions using company documents with strict role-based access control, prompt injection defense, and automated groundedness verification to prevent hallucination.
 
 ## Overview
 
-This project combines Retrieval-Augmented Generation (RAG) with grade security:
+This project combines Retrieval-Augmented Generation (RAG) with security:
 
 - Employees only retrieve documents relevant to their department/role (HR, Finance, Marketing, Engineering, CEO).
 - Every query passes through a security layer that detects prompt injection, jailbreak attempts, and role escalation.
@@ -117,13 +117,7 @@ rbac_project/
 
 ## Setup Instructions
 
-### 1. Clone the repository
-```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
-```
-
-### 2. Backend setup
+### Backend setup
 ```bash
 cd backend
 ```
@@ -133,7 +127,7 @@ Run the backend:
 uvicorn api:app --reload
 ```
 
-### 3. Frontend setup
+### Frontend setup
 ```bash
 cd frontend
 npm install
@@ -154,5 +148,4 @@ npm run dev
 - Fine-grained, attribute-based access control beyond department-level RBAC
 
 ## Tutorial
-[▶️ Watch Demo Video]([https://drive.google.com/file/d/YOUR_FILE_ID/view](https://drive.google.com/file/d/1uY0fDrlixw3F_94kf5zcLD50wYfY1bSF/view?usp=sharing))
-
+[![Watch Demo](https://img.shields.io/badge/▶️_Watch-Demo_Video-blue?style=for-the-badge)](https://drive.google.com/file/d/1uY0fDrlixw3F_94kf5zcLD50wYfY1bSF/view?usp=sharing)
