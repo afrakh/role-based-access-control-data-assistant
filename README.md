@@ -147,5 +147,3 @@ npm run dev
 - Document upload feature for dynamically adding new department-tagged content
 - Fine-grained, attribute-based access control beyond department-level RBAC
 
-## Tutorial
-[![Watch Demo](https://img.shields.io/badge/▶️_Watch-Demo_Video-blue?style=for-the-badge)](https://drive.google.com/file/d/1uY0fDrlixw3F_94kf5zcLD50wYfY1bSF/view?usp=sharing)
